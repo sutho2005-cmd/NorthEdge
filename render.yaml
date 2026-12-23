@@ -1,0 +1,15 @@
+# One-click deploy on Render. The free plan has no permanent disk: a restart or redeploy clears the tables.
+services:
+  - type: web
+    name: poker-chips
+    runtime: node
+    plan: free
+    rootDir: poker-chips
+    buildCommand: npm ci --omit=dev
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: NODE_VERSION
+        value: "22"

@@ -1,0 +1,21 @@
+{
+  "name": "poker-chips",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Play-chip tracker for live Texas Hold'em with a real deck",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/engine.test.js test/server.test.js",
+    "simulate": "node test/simulate.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "https-proxy-agent": "^9.1.0"
+  }
+}
